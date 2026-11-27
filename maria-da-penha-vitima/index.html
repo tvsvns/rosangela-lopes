@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosangela Lopes · Advocacia</title>
+<meta name="description" content="Orientação jurídica sigilosa para mulheres em situação de violência doméstica, com base na Lei Maria da Penha. Atendimento 24 horas. SP capital e região oeste.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#193536">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --teal:#193536; --teal-2:#22484a; --gold:#C6A568; --gold-soft:#d9c08f;
+    --ivory:#F6F2EA; --ink:#1d2526; --muted:#5d6869; --line:#e4ddd0;
+    --wa:#1f9d55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  a{color:inherit}
+
+  /* Header */
+  .top{background:var(--teal);color:var(--ivory);padding:14px 0;border-bottom:1px solid rgba(198,165,104,.35)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font-family:"Cormorant Garamond",serif;font-size:21px;letter-spacing:.02em}
+  .brand small{display:block;font-family:Inter,sans-serif;font-size:10.5px;letter-spacing:.32em;color:var(--gold);margin-top:-2px}
+  .top a.call{font-size:14px;color:var(--gold-soft);text-decoration:none;white-space:nowrap}
+
+  /* Hero */
+  .hero{background:linear-gradient(180deg,var(--teal) 0%,var(--teal-2) 100%);color:var(--ivory);padding:44px 0 52px}
+  .tag{display:inline-block;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);background:var(--gold);padding:5px 12px;border-radius:999px;font-weight:600}
+  .hero h1{font-size:44px;margin:18px 0 14px}
+  .hero p.lead{font-size:19px;color:#e7e3da;max-width:34ch}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-top:26px;padding:17px 22px;border-radius:12px;background:var(--wa);color:#fff;font-weight:600;font-size:17.5px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .btn svg{width:22px;height:22px;flex:none}
+  .trust{margin-top:18px;font-size:14px;color:var(--gold-soft)}
+  .trust span{white-space:nowrap}
+
+  /* Sections */
+  section{padding:46px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:32px;color:var(--teal);margin-bottom:14px}
+  section h2::after{content:"";display:block;width:44px;height:2px;background:var(--gold);margin-top:10px}
+  section p{color:var(--ink)}
+  ul.check{list-style:none;margin-top:14px}
+  ul.check li{padding-left:30px;position:relative;margin:10px 0}
+  ul.check li::before{content:"";position:absolute;left:4px;top:9px;width:12px;height:12px;border:2px solid var(--gold);border-radius:50%}
+  ol.steps{list-style:none;counter-reset:s;margin-top:8px}
+  ol.steps li{counter-increment:s;position:relative;padding:14px 0 14px 54px;border-bottom:1px dashed var(--line)}
+  ol.steps li:last-child{border-bottom:0}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:36px;height:36px;border-radius:50%;background:var(--teal);color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:21px;display:flex;align-items:center;justify-content:center}
+  ol.steps strong{color:var(--teal)}
+  .note{margin-top:16px;font-style:italic;color:var(--muted)}
+
+  .about{display:flex;gap:22px;align-items:flex-start}
+  .photo{flex:none;width:112px;height:112px;border-radius:50%;background:var(--teal);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:38px;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover}
+
+  details{border:1px solid var(--line);border-radius:10px;background:#fff;margin:10px 0}
+  summary{cursor:pointer;list-style:none;padding:16px 46px 16px 18px;font-weight:600;color:var(--teal);position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:18px;top:12px;font-size:24px;color:var(--gold);font-weight:400}
+  details[open] summary::after{content:"–"}
+  details p{padding:0 18px 16px;color:var(--muted)}
+
+  .final{background:var(--teal);color:var(--ivory);text-align:center;border-bottom:0}
+  .final h2{color:var(--ivory)}
+  .final h2::after{margin:10px auto 0}
+  .final .btn{margin:22px auto 0}
+
+  footer{background:#122627;color:#b9c2c2;font-size:13.5px;padding:28px 0 110px;text-align:center}
+  footer .brand{color:var(--ivory);margin-bottom:10px}
+  footer p{margin:6px 0}
+  footer .disc{margin-top:16px;font-size:12.5px;color:#8c9798;max-width:56ch;margin-left:auto;margin-right:auto}
+
+  /* Sticky WhatsApp (mobile) */
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(25,53,54,.96);backdrop-filter:blur(6px);border-top:1px solid rgba(198,165,104,.4);z-index:10}
+  .sticky .btn{margin:0 auto;padding:15px 18px;box-shadow:none}
+
+  @media (min-width:760px){
+    .hero{padding:72px 0 80px}
+    .hero h1{font-size:58px}
+    .sticky{left:auto;right:22px;bottom:22px;width:auto;padding:0;background:none;border:0;backdrop-filter:none}
+    .sticky .btn{width:auto;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.3)}
+    footer{padding-bottom:40px}
+  }
+
+  .alert{background:#fff;border-left:4px solid var(--gold);border-radius:10px;padding:20px 20px;box-shadow:0 4px 18px rgba(25,53,54,.08)}
+  .alert h2{font-size:26px}
+  .alert h2::after{display:none}
+  .emerg{background:#7a1f2b;color:#fff;font-size:14px;text-align:left;padding:10px 130px 10px 16px;line-height:1.45}
+  @media (min-width:760px){.emerg{text-align:center;padding:10px 140px}}
+  .emerg strong{font-size:16px}
+  .emerg a{color:#fff;font-weight:700}
+  .exit{position:fixed;top:12px;right:12px;z-index:20;background:#fff;color:var(--teal);border:2px solid var(--teal);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+  .top.has-exit .call{display:none}
+</style>
+</head>
+<body>
+<a class="exit" id="quick-exit" href="https://www.google.com/search?q=previs%C3%A3o+do+tempo">Sair rápido ✕</a>
+<div class="emerg">Em perigo agora? Ligue <strong><a href="tel:190">190</a></strong> · Orientação gratuita e anônima: <strong><a href="tel:180">180</a></strong></div>
+<header class="top has-exit">
+  <div class="wrap">
+    <div class="brand">Rosangela Lopes<small>ADVOCACIA</small></div>
+    <a class="call" href="tel:+5511947424631">(11) 94742-4631</a>
+  </div>
+</header>
+<main>
+  <div class="hero"><div class="wrap">
+    <span class="tag">Atendimento sigiloso · 24h</span>
+    <h1>Você não precisa passar por isso sozinha</h1>
+    <p class="lead">Orientação jurídica sigilosa para mulheres em situação de violência doméstica, com base na Lei Maria da Penha.</p>
+    <a class="btn wa-link" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg> Conversar com a advogada pelo WhatsApp</a>
+    <p class="trust"><span>Atendimento por mulher</span> · <span>Sigilo total</span> · <span>24 horas, todos os dias</span></p>
+  </div></div>
+  <section class=""><div class="wrap"><h2>Violência não é só agressão física</h2><p>A Lei Maria da Penha protege a mulher contra cinco formas de violência doméstica e familiar:</p><ul class="check"><li><strong>Física:</strong> empurrões, tapas, qualquer agressão ao corpo.</li><li><strong>Psicológica:</strong> ameaças, humilhações, controle, isolamento, perseguição.</li><li><strong>Sexual:</strong> qualquer relação ou ato sexual forçado.</li><li><strong>Patrimonial:</strong> reter, destruir ou controlar seu dinheiro, documentos ou bens.</li><li><strong>Moral:</strong> calúnia, difamação ou injúria.</li></ul></div></section><section class=""><div class="wrap"><h2>O que são as medidas protetivas</h2><p>São ordens do juiz para proteger você, como afastar o agressor de casa, proibir que ele se aproxime ou entre em contato com você e com sua família. Elas podem ser pedidas na delegacia e são analisadas com urgência.</p></div></section><section class=""><div class="wrap"><h2>Como a advogada pode ajudar</h2><ul class="check"><li>Orientar você sobre seus direitos e os caminhos possíveis, no seu tempo.</li><li>Acompanhar você na delegacia e no pedido de medidas protetivas.</li><li>Acompanhar o inquérito e o processo, inclusive atuando ao lado da acusação.</li><li>Orientar sobre o que fazer se uma medida protetiva for descumprida.</li></ul></div></section><section class=""><div class="wrap"><h2>Como funciona o primeiro contato</h2><ol class="steps"><li><strong>Você manda uma mensagem</strong> quando for seguro para você. Pode ser só "Olá".</li><li><strong>A advogada responde com discrição</strong> e pergunta se é seguro conversar naquele momento.</li><li><strong>Conversa sigilosa</strong> sobre o que está acontecendo e quais são as opções.</li><li><strong>Você decide os próximos passos.</strong> Nada é feito sem a sua concordância.</li></ol></div></section><section class=""><div class="wrap"><h2>Sobre a Dra. Rosangela Lopes</h2><div class="about"><div class="photo"><!-- trocar por <img src="../foto.jpg" alt="Dra. Rosangela Lopes"> -->RL</div><p>Advogada criminal, inscrita na OAB/SP sob o nº 479.568, com atuação da investigação à fase recursal. Atendimento 24 horas, todos os dias, presencial em São Paulo capital e na região oeste da Grande São Paulo (Osasco, Cotia, Carapicuíba, Itapevi, Taboão da Serra, Barueri, Jandira e cidades vizinhas), sempre direto com a advogada, sem intermediários. Atendo cada mulher com escuta, respeito e total sigilo.</p></div></div></section><section class=""><div class="wrap"><h2>Perguntas frequentes</h2><details><summary>Preciso de advogada para pedir medida protetiva?</summary><p>Não é obrigatório, você pode pedir diretamente na delegacia. A advogada pode orientar e acompanhar todo o caminho.</p></details><details><summary>Ele vai saber que procurei uma advogada?</summary><p>Não. O atendimento é sigiloso.</p></details><details><summary>Não tenho provas. Ainda posso pedir ajuda?</summary><p>Sim. Converse com a advogada para entender o que pode ser feito no seu caso.</p></details><details><summary>E se eu ainda não quiser denunciar?</summary><p>Você pode buscar orientação primeiro e decidir depois, no seu tempo.</p></details><details><summary>Não tenho como pagar agora.</summary><p>A Defensoria Pública oferece atendimento gratuito. Você também pode conversar com a advogada sobre honorários.</p></details></div></section>
+  <section class="final"><div class="wrap">
+    <h2>Quando se sentir segura, estou aqui</h2><p>Em perigo agora? Ligue 190. Central de Atendimento à Mulher: 180.</p>
+    <a class="btn wa-link" href="#">Conversar com a advogada pelo WhatsApp</a>
+  </div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="brand">Rosangela Lopes · Advocacia</div>
+    <p>OAB/SP 479.568</p>
+    <p><a href="mailto:rosangelalopes@adv.oabsp.org.br">rosangelalopes@adv.oabsp.org.br</a> · <a href="https://www.instagram.com/rosangela_lopesadv/" rel="noopener">@rosangela_lopesadv</a></p>
+    <p class="disc">Conteúdo de caráter informativo. Cada caso é analisado individualmente e não há garantia de resultado.</p>
+  </div>
+</footer>
+<div class="sticky"><a class="btn wa-link" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg> Conversar com a advogada</a></div>
+<script>
+  (function(){
+    var url = "https://wa.me/5511947424631?text=" + encodeURIComponent('Olá, Dra. Rosangela. Gostaria de uma orientação.');
+    document.querySelectorAll(".wa-link").forEach(function(a){
+      a.href = url; a.target = "_blank"; a.rel = "noopener";
+      a.addEventListener("click", function(){ if (window.gtag) gtag("event","whatsapp_click",{page:"maria_penha_vitima"}); });
+    });
+    var ex=document.getElementById("quick-exit");
+    if(ex){ex.addEventListener("click",function(e){e.preventDefault();window.location.replace(ex.href);});
+      document.addEventListener("keydown",function(e){if(e.key==="Escape")window.location.replace(ex.href);});}
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Rosangela Lopes · Advocacia</title>
+<meta name="description" content="Advocacia criminal em São Paulo e região oeste. Atendimento 24 horas, todos os dias. OAB/SP 479.568.">
+<meta name="theme-color" content="#193536">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#193536; --teal-2:#22484a; --gold:#C6A568; --gold-soft:#d9c08f;
+    --ivory:#F6F2EA; --ink:#1d2526; --muted:#5d6869; --line:#e4ddd0;
+    --wa:#1f9d55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  a{color:inherit}
+
+  /* Header */
+  .top{background:var(--teal);color:var(--ivory);padding:14px 0;border-bottom:1px solid rgba(198,165,104,.35)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font-family:"Cormorant Garamond",serif;font-size:21px;letter-spacing:.02em}
+  .brand small{display:block;font-family:Inter,sans-serif;font-size:10.5px;letter-spacing:.32em;color:var(--gold);margin-top:-2px}
+  .top a.call{font-size:14px;color:var(--gold-soft);text-decoration:none;white-space:nowrap}
+
+  /* Hero */
+  .hero{background:linear-gradient(180deg,var(--teal) 0%,var(--teal-2) 100%);color:var(--ivory);padding:44px 0 52px}
+  .tag{display:inline-block;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);background:var(--gold);padding:5px 12px;border-radius:999px;font-weight:600}
+  .hero h1{font-size:44px;margin:18px 0 14px}
+  .hero p.lead{font-size:19px;color:#e7e3da;max-width:34ch}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin-top:26px;padding:17px 22px;border-radius:12px;background:var(--wa);color:#fff;font-weight:600;font-size:17.5px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .btn svg{width:22px;height:22px;flex:none}
+  .trust{margin-top:18px;font-size:14px;color:var(--gold-soft)}
+  .trust span{white-space:nowrap}
+
+  /* Sections */
+  section{padding:46px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:32px;color:var(--teal);margin-bottom:14px}
+  section h2::after{content:"";display:block;width:44px;height:2px;background:var(--gold);margin-top:10px}
+  section p{color:var(--ink)}
+  ul.check{list-style:none;margin-top:14px}
+  ul.check li{padding-left:30px;position:relative;margin:10px 0}
+  ul.check li::before{content:"";position:absolute;left:4px;top:9px;width:12px;height:12px;border:2px solid var(--gold);border-radius:50%}
+  ol.steps{list-style:none;counter-reset:s;margin-top:8px}
+  ol.steps li{counter-increment:s;position:relative;padding:14px 0 14px 54px;border-bottom:1px dashed var(--line)}
+  ol.steps li:last-child{border-bottom:0}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:36px;height:36px;border-radius:50%;background:var(--teal);color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:21px;display:flex;align-items:center;justify-content:center}
+  ol.steps strong{color:var(--teal)}
+  .note{margin-top:16px;font-style:italic;color:var(--muted)}
+
+  .about{display:flex;gap:22px;align-items:flex-start}
+  .photo{flex:none;width:112px;height:112px;border-radius:50%;background:var(--teal);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:38px;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover}
+
+  details{border:1px solid var(--line);border-radius:10px;background:#fff;margin:10px 0}
+  summary{cursor:pointer;list-style:none;padding:16px 46px 16px 18px;font-weight:600;color:var(--teal);position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:18px;top:12px;font-size:24px;color:var(--gold);font-weight:400}
+  details[open] summary::after{content:"–"}
+  details p{padding:0 18px 16px;color:var(--muted)}
+
+  .final{background:var(--teal);color:var(--ivory);text-align:center;border-bottom:0}
+  .final h2{color:var(--ivory)}
+  .final h2::after{margin:10px auto 0}
+  .final .btn{margin:22px auto 0}
+
+  footer{background:#122627;color:#b9c2c2;font-size:13.5px;padding:28px 0 110px;text-align:center}
+  footer .brand{color:var(--ivory);margin-bottom:10px}
+  footer p{margin:6px 0}
+  footer .disc{margin-top:16px;font-size:12.5px;color:#8c9798;max-width:56ch;margin-left:auto;margin-right:auto}
+
+  /* Sticky WhatsApp (mobile) */
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(25,53,54,.96);backdrop-filter:blur(6px);border-top:1px solid rgba(198,165,104,.4);z-index:10}
+  .sticky .btn{margin:0 auto;padding:15px 18px;box-shadow:none}
+
+  @media (min-width:760px){
+    .hero{padding:72px 0 80px}
+    .hero h1{font-size:58px}
+    .sticky{left:auto;right:22px;bottom:22px;width:auto;padding:0;background:none;border:0;backdrop-filter:none}
+    .sticky .btn{width:auto;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.3)}
+    footer{padding-bottom:40px}
+  }
+
+.cards a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin:12px 0;text-decoration:none}
+.cards strong{color:var(--teal);font-family:"Cormorant Garamond",serif;font-size:24px;display:block}
+.cards span{color:var(--muted);font-size:15px}</style></head>
+<body>
+<header class="top"><div class="wrap"><div class="brand">Rosangela Lopes<small>ADVOCACIA</small></div><a class="call" href="tel:+5511947424631">(11) 94742-4631</a></div></header>
+<main><div class="hero"><div class="wrap"><span class="tag">Atendimento 24h · todos os dias</span>
+<h1>Advocacia criminal</h1><p class="lead">Atendimento direto com a advogada em São Paulo capital e na região oeste da Grande São Paulo.</p></div></div>
+<section><div class="wrap cards">
+<a href="audiencia-de-custodia/"><strong>Audiência de Custódia</strong><span>Alguém da sua família foi preso em flagrante</span></a>
+<a href="maria-da-penha-defesa/"><strong>Lei Maria da Penha · Defesa</strong><span>Medida protetiva, intimação ou investigação</span></a>
+<a href="maria-da-penha-vitima/"><strong>Lei Maria da Penha · Apoio à mulher</strong><span>Orientação sigilosa para mulheres em situação de violência</span></a>
+</div></section></main>
+<footer><div class="wrap"><div class="brand">Rosangela Lopes · Advocacia</div><p>OAB/SP 479.568</p>
+<p><a href="mailto:rosangelalopes@adv.oabsp.org.br">rosangelalopes@adv.oabsp.org.br</a> · <a href="https://www.instagram.com/rosangela_lopesadv/" rel="noopener">@rosangela_lopesadv</a></p>
+<p class="disc">Conteúdo de caráter informativo. Cada caso é analisado individualmente e não há garantia de resultado.</p></div></footer>
+</body></html>
